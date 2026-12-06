@@ -1600,6 +1600,7 @@ Sitemap: ${siteUrl}/sitemap.xml
               collapsed: false,
               items: [
                 { text: 'Tổng quan', link: '/vi-vn/ai-news/' },
+                { text: 'Điểm tin 06/12/2026', link: '/vi-vn/ai-news/2026-12-06' },
                 { text: 'Điểm tin 05/12/2026', link: '/vi-vn/ai-news/2026-12-05' },
                 { text: 'Điểm tin 30/11/2026', link: '/vi-vn/ai-news/2026-11-30' },
                 { text: 'Điểm tin 29/11/2026', link: '/vi-vn/ai-news/2026-11-29' },
