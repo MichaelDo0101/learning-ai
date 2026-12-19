@@ -9,6 +9,7 @@ Chuyên mục này gồm các cập nhật AI đáng chú ý theo hướng thự
 
 ## Số mới nhất
 
+- [Điểm tin ngày 19/12/2026](./2026-12-19.md)
 - [Điểm tin ngày 18/12/2026](./2026-12-18.md)
 - [Điểm tin ngày 17/12/2026](./2026-12-17.md)
 - [Điểm tin ngày 16/12/2026](./2026-12-16.md)
